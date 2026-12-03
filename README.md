@@ -21,16 +21,6 @@ An offline-first personal expense, multi-account, recurring bills, and split-due
 
 ---
 
-## Screenshots
-
-| Home & Safe-to-Spend | Banks & Cards | Expense Ledger & Budgets | Analytics & Security |
-| :---: | :---: | :---: | :---: |
-| ![Home Screen](screenshots/home.png) | ![Accounts Screen](screenshots/accounts.png) | ![Expenses Screen](screenshots/expenses.png) | ![Stats & Security](screenshots/stats.png) |
-
-*(Create a `screenshots/` folder in your repository root and upload your PNG/JPG files matching the filenames above.)*
-
----
-
 ## Tech Stack
 
 * **Language & UI:** Kotlin, Jetpack Compose, Material 3, Material You Dynamic Color
