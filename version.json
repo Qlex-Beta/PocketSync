@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "releaseNotes": "Initial production release of PocketSync v1.0.",
+  "versionCode": 3,
+  "versionName": "2.0",
+  "releaseNotes": "Material 3 UI polish, smoother tab swiping, 4-digit App PIN lock, and custom auto-lock timeouts.",
   "apkUrl": "https://github.com/Qlex-Beta/PocketSync/releases/latest/download/app-release.apk"
 }
